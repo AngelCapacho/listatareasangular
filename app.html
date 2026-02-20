@@ -1,0 +1,11 @@
+<h2>Lista de tareas</h2>
+
+<input [(ngModel)]="tarea" placeholder="Escribe una tarea">
+<button (click)="agregar()">Agregar</button>
+
+<ul>
+  <li *ngFor="let item of lista">
+    {{ item }}
+  </li>
+</ul>
+<router-outlet />
